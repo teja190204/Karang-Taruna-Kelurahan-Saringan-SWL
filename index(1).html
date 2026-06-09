@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karang Taruna Saringan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f5f5}
+nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,.45);padding:15px;z-index:1000}
+nav ul{display:flex;justify-content:center;gap:20px;list-style:none}
+nav a{color:#fff;text-decoration:none;font-weight:bold}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url('logo.png') center/contain no-repeat,#d62828;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h1{font-size:3rem}
+section{padding:70px 10%}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.1);margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.stat{background:#d62828;color:#fff;padding:20px;border-radius:10px;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.gallery div{height:180px;background:#ddd;border-radius:10px;display:flex;align-items:center;justify-content:center}
+footer{background:#003049;color:#fff;text-align:center;padding:20px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:15px 18px;border-radius:50%;text-decoration:none;font-size:24px}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.active{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Beranda</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#struktur">Struktur</a></li>
+<li><a href="#proker">Program Kerja</a></li>
+<li><a href="#galeri">Galeri</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<h1>KARANG TARUNA SARINGAN</h1>
+<p>Kelurahan Saringan • Kecamatan Barangin • Kota Sawahlunto</p>
+</section>
+
+<section id="tentang" class="reveal">
+<h2>Tentang Kami</h2>
+<div class="card">
+Karang Taruna Kelurahan Saringan merupakan organisasi sosial kepemudaan yang menjadi wadah pengembangan generasi muda yang aktif, kreatif, dan peduli terhadap masyarakat.
+</div>
+</section>
+
+<section class="reveal">
+<h2>Statistik Organisasi</h2>
+<div class="stats">
+<div class="stat"><h3>4</h3><p>DPH</p></div>
+<div class="stat"><h3>6</h3><p>Divisi</p></div>
+<div class="stat"><h3>20+</h3><p>Pengurus</p></div>
+<div class="stat"><h3>2026-2031</h3><p>Periode</p></div>
+</div>
+</section>
+
+<section id="struktur" class="reveal">
+<h2>Struktur Organisasi</h2>
+<div class="grid">
+<div class="card"><h3>DPH</h3><p>Ketua: Teja Ariwatan Kurnia<br>Wakil: Dicky Dwi Cahyo Saputro<br>Sekretaris: Regina Feola Puteri<br>Bendahara: Anisya Kinanti</p></div>
+<div class="card"><h3>Kaderisasi</h3><p>Najha Alfasya Razadee<br>Khalif Septian Ramadhani<br>Fadlan Aditya Pratama</p></div>
+<div class="card"><h3>Kerohanian</h3><p>Lovely Eliza<br>M. Habib<br>Zakia Fitri Sakinah</p></div>
+<div class="card"><h3>Sosial & Pengabdian</h3><p>Kak Wulandari PSM<br>Sandi Ferdian</p></div>
+<div class="card"><h3>Olahraga Minat & Bakat</h3><p>Candra Lesmana<br>Hatyas Tysha<br>Boby Setiawan<br>Cintia Monicha</p></div>
+<div class="card"><h3>Informasi & Komunikasi</h3><p>Fajri Kurnia Syandi<br>Amelia Defita<br>Rico Fernandho<br>Alya Suci Suferian<br>Keysa Adrianti</p></div>
+</div>
+</section>
+
+<section id="proker" class="reveal">
+<h2>Program Kerja</h2>
+<div class="card"><ul>
+<li>Pelatihan Kepemimpinan Pemuda</li>
+<li>Peringatan HUT RI</li>
+<li>Gotong Royong</li>
+<li>Bazar UMKM</li>
+<li>Turnamen Olahraga</li>
+<li>Kegiatan Keagamaan</li>
+<li>Pelatihan Digital Marketing</li>
+</ul></div>
+</section>
+
+<section id="galeri" class="reveal">
+<h2>Galeri Kegiatan</h2>
+<div class="gallery">
+<div>Foto 1</div>
+<div>Foto 2</div>
+<div>Foto 3</div>
+<div>Foto 4</div>
+</div>
+</section>
+
+<section id="kontak" class="reveal">
+<h2>Contact Person</h2>
+<div class="card">
+<b>Teja Ariwatan Kurnia</b><br>
+WhatsApp: 08217698425<br>
+Kelurahan Saringan, Kecamatan Barangin, Kota Sawahlunto
+</div>
+</section>
+
+<footer>
+© 2026 Karang Taruna Kelurahan Saringan
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6282176984225">☎</a>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+reveals.forEach(r=>{
+const top=r.getBoundingClientRect().top;
+if(top<window.innerHeight-100){r.classList.add('active');}
+});
+});
+</script>
+
+</body>
+</html>
